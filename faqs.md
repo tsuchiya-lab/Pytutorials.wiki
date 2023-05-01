@@ -14,10 +14,8 @@ We also assume `maxent_graph` is located in `/Users/someone/Donwloads/maxent_gra
 
 ```python
 import sys
-from pathlib import Path
 str_path = "/Users/someone/Donwloads/maxent_graph_master"
-path = Path(str_path)  # convert string to path object
-sys.path.append(path)
+sys.path.append(str_path)
 
 import maxent_graph  # Now we can import
 ```
