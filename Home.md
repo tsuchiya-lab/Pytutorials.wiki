@@ -1,7 +1,7 @@
 Python Tutorials
 
 ## Installation
-* [macOS](instalation_macos)
+* [macOS](installation_macos)
 
 ## FAQs
 * [OS independent](faqs)
